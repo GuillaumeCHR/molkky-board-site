@@ -13,3 +13,8 @@ h2 { font-size: 21px; margin-top: 32px; color: var(--primary); }
 .muted { color: var(--muted); font-size: 15px; }
 a { color: var(--primary); }
 footer { margin-top: 48px; font-size: 14px; color: var(--muted); }
+.stores { display: flex; flex-wrap: wrap; gap: 12px; margin: 20px 0; }
+.store { display: inline-block; padding: 12px 20px; border-radius: 999px; background: var(--primary); color: var(--bg); text-decoration: none; }
+.store.soon { background: var(--surface); color: var(--text); }
+.shots { display: flex; gap: 12px; overflow-x: auto; margin: 24px 0; }
+.shots img { border-radius: 16px; height: auto; flex: 0 0 auto; }

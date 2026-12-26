@@ -16,8 +16,9 @@
 </header>
 
 <h1>Politique de confidentialité</h1>
-<p class="muted">S'applique à l'application Android Molkky Board (<code>com.yogistudio.molkkyboard</code>), éditée par Yogi Studio.
-Dernière mise à jour : 29 octobre 2026.</p>
+<p class="muted">S'applique aux applications Molkky Board pour Android et iPhone (<code>com.yogistudio.molkkyboard</code>), éditées par Yogi Studio.
+Dernière mise à jour : 26 décembre 2026.
+Les différences entre les deux versions sont signalées : la version iPhone n'a pas de partie à plusieurs téléphones et n'ouvre aucune connexion réseau.</p>
 
 <div class="card">
   <strong>En bref :</strong> Molkky Board n'a ni compte, ni publicité, ni traceur, ni mesure d'audience.
@@ -33,23 +34,26 @@ Contact : <a href="mailto:yogistudiofr@gmail.com">yogistudiofr@gmail.com</a>.</p
 <p><strong>Aucune.</strong> Yogi Studio n'exploite aucun serveur pour l'application et n'en reçoit aucune donnée : pas de compte,
 pas d'identifiant, pas de localisation, pas de contacts, pas de statistiques d'utilisation, pas d'identifiant publicitaire.
 L'application ne contient aucune bibliothèque de publicité, de mesure d'audience, d'attribution ni de rapport de plantage
-(vérifié automatiquement à chaque compilation avec la liste de traceurs d'Exodus Privacy).</p>
+(vérifié automatiquement à chaque compilation Android avec la liste de traceurs d'Exodus Privacy ; la version iPhone
+n'en contient pas non plus).</p>
 
 <h2>3. Données enregistrées sur votre téléphone</h2>
 <p>Pour fonctionner, l'application enregistre uniquement sur votre téléphone :</p>
 <ul>
   <li>les noms ou pseudos que vous saisissez pour les joueurs et les équipes, leurs couleurs et emblèmes ;</li>
   <li>vos parties (chaque lancer), d'où sont recalculés scores, historique, statistiques, records et badges ;</li>
-  <li>une photo de joueur, seulement si vous en ajoutez une (prise avec l'appareil photo ou choisie dans la galerie ;
+  <li>une photo de joueur, seulement si vous en ajoutez une (prise avec l'appareil photo ou choisie dans la galerie ou la photothèque ;
       elle est réduite et réencodée, sans localisation ni autre métadonnée) ;</li>
   <li>vos réglages (langue, mode de saisie, sons, annonces vocales…) ;</li>
-  <li>en cas de plantage, un rapport technique (version de l'app, version d'Android, modèle du téléphone, types d'erreurs ;
+  <li>sur Android, en cas de plantage, un rapport technique (version de l'app, version d'Android, modèle du téléphone, types d'erreurs ;
       aucune donnée de partie ni identifiant), conservé jusqu'à ce que vous décidiez quoi en faire.</li>
 </ul>
-<p>Ces données sont exclues des sauvegardes Android dans le cloud et des transferts d'appareil. Vous pouvez tout supprimer
+<p>Sur Android, ces données sont exclues des sauvegardes dans le cloud et des transferts d'appareil. Sur iPhone, comme celles
+de la plupart des apps, elles font partie des sauvegardes de l'iPhone (iCloud ou ordinateur), gérées par Apple dans votre
+propre compte ; Yogi Studio n'y a pas accès. Vous pouvez tout supprimer
 à tout moment dans Réglages › Données › « Supprimer toutes mes données », ou en désinstallant l'application.</p>
 
-<h2>4. Jouer à plusieurs téléphones (« partie à côté »)</h2>
+<h2>4. Jouer à plusieurs téléphones (« partie à côté », Android seulement)</h2>
 <p>Quand l'organisateur partage une partie, les autres téléphones la rejoignent en scannant un QR code. Les téléphones
 échangent alors <strong>directement entre eux</strong>, sur le même Wi-Fi ou sur un point d'accès local créé par le
 téléphone de l'organisateur, sans connexion à Internet et sans serveur.</p>
@@ -65,8 +69,10 @@ téléphone de l'organisateur, sans connexion à Internet et sans serveur.</p>
 <p>L'application déclare la permission Internet parce qu'Android l'exige pour toute connexion réseau, y compris sur le réseau
 local. L'application ne se connecte qu'aux téléphones de la partie, sur des adresses locales privées ; elle ne se connecte
 jamais à un serveur sur Internet.</p>
+<p>La version iPhone ne propose pas cette fonction et n'ouvre aucune connexion réseau.</p>
 
 <h2>5. Autorisations</h2>
+<p>Sur Android :</p>
 <ul>
   <li><strong>Appareil photo</strong> (facultatif) : pour scanner le QR code de l'organisateur, et pour prendre une photo de
       joueur ou de vignette avec l'appareil photo du téléphone. Les photos peuvent aussi être choisies dans la galerie, sans
@@ -78,26 +84,38 @@ jamais à un serveur sur Internet.</p>
   <li><strong>État du réseau et du Wi-Fi, service de premier plan</strong> : pour que la partie partagée reste joignable
       quand l'écran de l'organisateur est éteint.</li>
 </ul>
+<p>Sur iPhone :</p>
+<ul>
+  <li><strong>Appareil photo</strong> (facultatif) : pour prendre une photo de joueur ou du moment.</li>
+  <li><strong>Ajout à la photothèque</strong> (facultatif) : seulement quand vous choisissez « Enregistrer l'image » dans la
+      feuille de partage. L'application ne lit jamais votre photothèque : les photos sont choisies avec le sélecteur du
+      système, qui ne demande aucune autorisation.</li>
+</ul>
 <p>L'application ne demande jamais votre localisation, vos contacts, le micro ni vos fichiers. Vous pouvez refuser toute
-autorisation : l'application continue de fonctionner sur un seul téléphone.</p>
+autorisation : l'application continue de fonctionner.</p>
 
 <h2>6. Ce que vous choisissez d'envoyer</h2>
 <ul>
   <li><strong>Partage d'un moment :</strong> images, vidéos ou GIF sont créés sur votre téléphone et envoyés uniquement à
-      l'application que vous choisissez dans la feuille de partage d'Android. Ils ne contiennent que ce qui y est affiché,
+      l'application que vous choisissez dans la feuille de partage d'Android ou d'iOS (vidéos et GIF : Android seulement). Ils ne contiennent que ce qui y est affiché,
       sans métadonnées.</li>
   <li><strong>Fichier de sauvegarde :</strong> créé seulement à votre demande, enregistré où vous le choisissez.</li>
-  <li><strong>Rapport de plantage ou retour :</strong> envoyé seulement si vous le décidez, par e-mail depuis votre propre
+  <li><strong>Rapport de plantage (Android) ou message à Yogi Studio :</strong> envoyé seulement si vous le décidez, par e-mail depuis votre propre
       messagerie, après en avoir vu tout le contenu.</li>
   <li><strong>Annonces vocales</strong> (désactivées par défaut) : le texte à lire est confié au moteur de synthèse vocale
       installé sur votre téléphone.</li>
 </ul>
 
-<h2>7. Google Play</h2>
-<p>L'application est distribuée par Google Play. Google peut traiter des données sur les installations et la stabilité de
+<h2>7. Google Play et App Store</h2>
+<p>L'application Android est distribuée par Google Play. Google peut traiter des données sur les installations et la stabilité de
 l'application selon sa propre politique de confidentialité
 (<a href="https://policies.google.com/privacy?hl=fr">policies.google.com/privacy</a>). Yogi Studio ne voit que les
 statistiques agrégées fournies par la Play Console.</p>
+<p>L'application iPhone est distribuée par l'App Store (et TestFlight pour les versions de test). Apple peut traiter des
+données sur les installations et la stabilité de l'application selon sa propre politique de confidentialité
+(<a href="https://www.apple.com/fr/legal/privacy/">apple.com/fr/legal/privacy</a>) ; les rapports de plantage et les
+statistiques ne sont partagés avec les développeurs que si vous l'avez autorisé dans les réglages de l'iPhone. Yogi Studio
+ne voit que ce qu'Apple fournit dans App Store Connect.</p>
 
 <h2>8. Enfants</h2>
 <p>Molkky Board s'adresse aux adolescents et aux adultes (13 ans et plus) et ne cible pas les enfants.</p>

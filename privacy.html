@@ -16,8 +16,9 @@
 </header>
 
 <h1>Privacy policy</h1>
-<p class="muted">Applies to the Molkky Board Android app (<code>com.yogistudio.molkkyboard</code>), published by Yogi Studio.
-Last updated: 29 October 2026.</p>
+<p class="muted">Applies to the Molkky Board apps for Android and iPhone (<code>com.yogistudio.molkkyboard</code>), published by Yogi Studio.
+Last updated: 26 December 2026.
+Where the two versions differ, this is stated: the iPhone version has no game on several phones and makes no network connection at all.</p>
 
 <div class="card">
   <strong>In short:</strong> Molkky Board has no account, no advertising, no trackers and no analytics.
@@ -32,23 +33,26 @@ Contact: <a href="mailto:yogistudiofr@gmail.com">yogistudiofr@gmail.com</a>.</p>
 <h2>2. Data Yogi Studio collects</h2>
 <p><strong>None.</strong> Yogi Studio runs no server for the app and receives no data from it: no account, no identifier,
 no location, no contacts, no usage statistics, no advertising identifier. The app contains no advertising, analytics,
-attribution or crash-reporting library (checked automatically against the Exodus Privacy tracker list at every build).</p>
+attribution or crash-reporting library (checked automatically against the Exodus Privacy tracker list at every Android build;
+the iPhone version contains no third-party library of this kind either).</p>
 
 <h2>3. Data stored on your phone</h2>
 <p>To work, the app stores the following on your phone only:</p>
 <ul>
   <li>the names or nicknames you enter for players and teams, their colors and emblems;</li>
   <li>your games (every throw), from which scores, history, statistics, records and badges are computed;</li>
-  <li>a player photo, only if you choose to add one (taken with the camera or picked from your gallery; it is resized and
+  <li>a player photo, only if you choose to add one (taken with the camera or picked from your gallery or photo library; it is resized and
       re-encoded, without location or other metadata);</li>
   <li>your settings (language, input mode, sounds, voice announcements…);</li>
-  <li>if the app crashes, a technical report (app version, Android version, phone model, error types; no game data and
+  <li>on Android, if the app crashes, a technical report (app version, Android version, phone model, error types; no game data and
       no identifier), kept until you decide what to do with it.</li>
 </ul>
-<p>This data is excluded from Android cloud backups and device transfers. You can delete everything at any time in
+<p>On Android, this data is excluded from cloud backups and device transfers. On iPhone, like the data of most apps, it is
+part of your iPhone backups (iCloud or computer), which Apple manages in your own account; Yogi Studio has no access to them.
+You can delete everything at any time in
 Settings › Data › “Delete all my data”, or by uninstalling the app.</p>
 
-<h2>4. Playing on several phones (“Play nearby”)</h2>
+<h2>4. Playing on several phones (“Play nearby”, Android only)</h2>
 <p>When the organizer shares a game, the other phones join by scanning a QR code. The phones then exchange data
 <strong>directly with each other</strong>, over the same Wi-Fi network or over a local hotspot created by the
 organizer's phone, without any Internet connection and without any server.</p>
@@ -63,8 +67,10 @@ organizer's phone, without any Internet connection and without any server.</p>
 </ul>
 <p>The app declares the Internet permission because Android requires it for any network connection, including on the local
 network. The app only connects to phones of the game, on private local addresses; it never connects to an Internet server.</p>
+<p>The iPhone version does not offer this feature and opens no network connection.</p>
 
 <h2>5. Permissions</h2>
+<p>On Android:</p>
 <ul>
   <li><strong>Camera</strong> (optional): to scan the organizer's QR code, and to take a player photo or a photo for a share card with your phone's camera. Photos can also be picked from your gallery, without this permission.</li>
   <li><strong>Nearby devices / local network</strong>: to create the local hotspot and connect phones during a game played
@@ -72,24 +78,34 @@ network. The app only connects to phones of the game, on private local addresses
   <li><strong>Notifications</strong> (optional): to show the game in progress and, on the organizer's phone, that sharing is active.</li>
   <li><strong>Network and Wi-Fi state, foreground service</strong>: to keep the shared game reachable while the organizer's screen is off.</li>
 </ul>
+<p>On iPhone:</p>
+<ul>
+  <li><strong>Camera</strong> (optional): to take a player photo or a photo of the moment.</li>
+  <li><strong>Add to your photo library</strong> (optional): only when you choose “Save image” from the share sheet.
+      The app never reads your photo library: photos are picked with the system picker, which needs no permission.</li>
+</ul>
 <p>The app never asks for your location, contacts, microphone or files. You can refuse any permission: the app keeps
-working on a single phone.</p>
+working.</p>
 
 <h2>6. Things you choose to send</h2>
 <ul>
   <li><strong>Sharing a moment:</strong> images, videos or GIFs are created on your phone and sent only to the app you pick
-      in the Android share sheet. They contain only the information shown on them, without metadata.</li>
+      in the share sheet of Android or iOS (videos and GIFs: Android only). They contain only the information shown on them, without metadata.</li>
   <li><strong>Backup file:</strong> created only when you ask, saved where you choose.</li>
-  <li><strong>Crash report or feedback:</strong> sent only if you choose to, by e-mail from your own e-mail app, after you
+  <li><strong>Crash report (Android) or message to Yogi Studio:</strong> sent only if you choose to, by e-mail from your own e-mail app, after you
       have seen its full content.</li>
   <li><strong>Voice announcements</strong> (off by default): the text to read is handed to the speech engine installed on
       your phone.</li>
 </ul>
 
-<h2>7. Google Play</h2>
-<p>The app is distributed through Google Play. Google may process data about installs and app stability under its own
+<h2>7. Google Play and the App Store</h2>
+<p>The Android app is distributed through Google Play. Google may process data about installs and app stability under its own
 privacy policy (<a href="https://policies.google.com/privacy">policies.google.com/privacy</a>). Yogi Studio only
 sees the aggregated statistics provided by the Play Console.</p>
+<p>The iPhone app is distributed through the App Store (and TestFlight for test versions). Apple may process data about
+installs and app stability under its own privacy policy (<a href="https://www.apple.com/legal/privacy/">apple.com/legal/privacy</a>);
+crash reports and analytics are shared with developers only if you have allowed it in your iPhone settings. Yogi Studio
+only sees what Apple provides in App Store Connect.</p>
 
 <h2>8. Children</h2>
 <p>Molkky Board is intended for teenagers and adults (13 and over) and is not directed to children.</p>
